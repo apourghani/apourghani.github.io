@@ -23,6 +23,8 @@ paper_url: https://arxiv.org/abs/2611.13414v1
   <figcaption class="caption">Figure 1 · CC BY 4.0</figcaption>
 </figure>
 
-Erfan Baghaei Potraghloo, Milad Heidari Sorkhehdizaj, Shahab Rahimirad, Aliasghar Pourghani, Seyedarmin Azizi, Souvik Kundu, Abolfazl Hashemi, Joseph Campbell, and Vijay Gupta
+Erfan Baghaei Potraghloo\*, Milad Heidari Sorkhehdizaj\*, Shahab Rahimirad\*, Aliasghar Pourghani\*, Seyedarmin Azizi, Souvik Kundu, Abolfazl Hashemi, Joseph Campbell, and Vijay Gupta
+
+\*Equal contribution
 
 [arXiv]({{ page.paper_url }}) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)

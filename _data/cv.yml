@@ -1,6 +1,6 @@
-name: Aliasghar Pourghani Tazehshahri
+name: Aliasghar (Amin) Pourghani
 publication_name: Aliasghar Pourghani
-position: PhD researcher in Electrical and Computer Engineering at Purdue University
+position: Ph.D. student, Purdue ECE · Reinforcement learning, LLM post-training, optimization
 
 publications:
   - title: Quotient-Categorical Representations for Bellman-Compatible Average-Reward Distributional Reinforcement Learning
@@ -9,20 +9,21 @@ publications:
       - Aliasghar Pourghani
       - Vijay Gupta
       - Abolfazl Hashemi
-    venue: NeurIPS 2026 (accepted)
+    venue: NeurIPS 2026
     arxiv: "2605.11289"
 
   - title: "Free Lunch Uncertainty: Sequence-Level Rényi Entropy from Particle Decoding for Adaptive LLM Reasoning"
     authors:
-      - Aliasghar Pourghani
       - Erfan Baghaei Potraghloo
       - Milad Heidari Sorkhehdizaj
       - Shahab Rahimirad
+      - Aliasghar Pourghani
       - Seyedarmin Azizi
       - Souvik Kundu
       - Abolfazl Hashemi
       - Joseph Campbell
       - Vijay Gupta
+    venue: Preprint, 2026
     joint_first_count: 4
     arxiv: "2611.13414"
 
@@ -33,48 +34,57 @@ publications:
       - Mahsa Ghasemi
       - Vijay Gupta
       - Abolfazl Hashemi
+    venue: Preprint, 2026
     arxiv: "2608.22765"
 
 research:
-  - title: Research Assistant
+  - title: Graduate Research Assistant
     institution: Purdue University
-    dates: 2024–Present
+    dates: Aug. 2024–Present
     contributions:
-      - topic: Knowledge distillation (ongoing)
-        description: Study on-policy knowledge distillation for LLMs, using teacher predictions to train the student on responses it generates.
-      - topic: Average-reward distributional reinforcement learning
-        description: Developed a quotient-categorical representation for bias distributions. Proved nonexpansiveness of the projected Bellman operator in a Cramér metric, established fixed-point existence, and proved convergence guarantees for sampled temporal-difference updates.
-      - topic: Control under coupled dynamics
-        description: Analyzed when distributional Bellman updates converge in Wasserstein distance to the optimal joint return law. Derived sample-based targets for estimating the first two joint return moments with neural networks.
-      - topic: Adaptive LLM inference
-        description: Designed a two-pass decoding policy for Qwen2.5-Math-7B that matched the 64-particle baseline’s mean MATH500 accuracy of 76.6% with 27.5% fewer particles across three seeds at the same escalation rate. Estimated sequence-level Rényi entropy from existing sequential Monte Carlo weights without extra model calls.
+      - topic: On-policy distillation for LLM post-training (ongoing)
+        description: Developing on-policy distillation, where the student LLM learns from teacher feedback on its own samples.
+      - topic: Adaptive test-time compute for LLM reasoning (joint first author)
+        description: Showed that SMC power-sampling decoding already estimates sequence-level Rényi entropy, an uncertainty signal at zero extra model calls. Order-1/2 entropy was the best zero-cost selective-prediction signal in 10 of 13 settings; on MATH500 its AUROC exceeded log-probability by 0.022–0.044 for all four models. Designed a two-pass particle-allocation policy for Qwen2.5-Math-7B that matches the 64-particle baseline on MATH500 (76.6%, 3 seeds) with 34.2% fewer particles.
+      - topic: Average-reward distributional RL (NeurIPS 2026)
+        description: Designed a quotient-categorical representation that makes distributional RL Bellman-compatible in the average-reward setting. Proved non-expansiveness and fixed-point existence of the projected operator, and almost-sure convergence with finite-iteration bounds for TD learning under i.i.d. and Markovian sampling, including with an online gain estimate.
+      - topic: Optimal control in coupled-dynamics environments
+        description: Defined a distributional Bellman optimality operator for joint MDPs and proved Wasserstein convergence to the optimal joint return law; derived sampled targets for neural estimation of its first two moments.
 
-  - title: Research Assistant
-    institution: Sharif University of Technology
-    dates: 2022–2023
-    description: Studied computer vision and multimodal learning in the AICD Lab.
+projects:
+  - title: Plasticity loss in PPO under distribution shift
+    context: Course project, Purdue
+    description: Studied neuron dormancy in PPO agents on stationary and non-stationary MuJoCo tasks; developed a predictive-margin metric that flags neurons at risk of dormancy, and compared plasticity-preserving methods.
 
 education:
   - institution: Purdue University
     location: West Lafayette, IN
-    dates: Aug. 2024–Present
-    degree: PhD in Electrical and Computer Engineering
-    detail: Expected 2029. Advised by Vijay Gupta and Abolfazl Hashemi.
+    dates: Aug. 2024–2029 (expected)
+    degree: Ph.D. in Electrical and Computer Engineering
+    detail: Advisors Vijay Gupta and Abolfazl Hashemi
 
   - institution: Sharif University of Technology
     location: Tehran, Iran
     dates: 2019–2024
-    degree: BSc in Electrical Engineering (18.03/20)
-    detail: Minor in Applied Mathematics (19.23/20).
+    degree: B.Sc. in Electrical Engineering, Minor in Applied Mathematics
+    detail: "GPA: 18.03/20 (B.Sc.), 19.23/20 (Minor)"
 
 skills:
-  - area: Programming
-    tools: Python, C/C++, Java
-  - area: ML and tools
-    tools: PyTorch, TensorFlow, NumPy, pandas, PPO, MuJoCo, Docker, Linux
+  - area: Methods
+    tools: PPO, GRPO, DPO, distributional RL, TD learning, knowledge distillation, sequential Monte Carlo decoding
+  - area: Compute
+    tools: Experiments with 1B to ~75B-parameter models on 4× NVIDIA A100 80GB
+  - area: ML stack
+    tools: PyTorch, Hugging Face Transformers, vLLM, MuJoCo, NumPy, pandas
+  - area: Languages and tools
+    tools: Python, C/C++, Docker, Linux, Git
+  - area: Coursework
+    tools: Reinforcement Learning, Convex Optimization, Optimization for Deep Learning, Statistical ML, Deep Learning (graduate), Real Analysis
 
 honors:
+  - title: "Reviewer: EMNLP, NAACL"
+    dates: "2026"
   - title: Silver Medal, Iranian National Mathematics Olympiad
     dates: "2018"
-  - title: Ranked 53rd among 160,000+ applicants, Iranian university entrance exam
+  - title: Ranked 53rd of 160,000+ applicants, Iranian national university entrance exam
     dates: "2019"

@@ -33,7 +33,7 @@ layout: default
                 {{ author | escape }}
               {%- endif -%}
               {%- if paper.joint_first_count and forloop.index <= paper.joint_first_count -%}
-                <sup aria-label="joint first author">*</sup>
+                <sup aria-label="equal contribution">*</sup>
               {%- endif -%}
               {%- unless forloop.last %}, {% endunless -%}
             {% endfor %}
@@ -41,7 +41,7 @@ layout: default
           <p class="research-cv__citation">
             {% if paper.venue %}<strong>{{ paper.venue | escape }}</strong> · {% endif %}
             arXiv:{{ paper.arxiv }}
-            {% if paper.joint_first_count %} · <span>*Joint first authors</span>{% endif %}
+            {% if paper.joint_first_count %} · <span>*Equal contribution</span>{% endif %}
           </p>
         </li>
       {% endfor %}
@@ -70,6 +70,23 @@ layout: default
     </ul>
   </section>
 
+  {% if cv.projects %}
+  <section class="research-cv__section" aria-labelledby="cv-projects">
+    <h2 id="cv-projects">Selected project</h2>
+    <ul class="research-cv__entries">
+      {% for entry in cv.projects %}
+        <li>
+          <div class="research-cv__entry-heading">
+            <h3>{{ entry.title | escape }}</h3>
+            <p class="research-cv__date">{{ entry.context | escape }}</p>
+          </div>
+          <p>{{ entry.description | escape }}</p>
+        </li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+
   <section class="research-cv__section" aria-labelledby="cv-education">
     <h2 id="cv-education">Education</h2>
     <ul class="research-cv__entries">
@@ -97,7 +114,7 @@ layout: default
   </section>
 
   <section class="research-cv__section" aria-labelledby="cv-honors">
-    <h2 id="cv-honors">Honors</h2>
+    <h2 id="cv-honors">Service and honors</h2>
     <ul class="research-cv__entries">
       {% for honor in cv.honors %}
         <li class="research-cv__entry-heading">
