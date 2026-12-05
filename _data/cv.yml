@@ -73,7 +73,7 @@ skills:
   - area: Methods
     tools: PPO, GRPO, DPO, distributional RL, TD learning, knowledge distillation, sequential Monte Carlo decoding
   - area: Compute
-    tools: Models from 1B to 72B parameters on 4× NVIDIA A100 80GB (72B inference for Free Lunch Uncertainty)
+    tools: 4× NVIDIA A100 80GB; models from 1B to 72B parameters (72B for inference)
   - area: ML stack
     tools: PyTorch, Hugging Face Transformers, vLLM, MuJoCo, NumPy, pandas
   - area: Languages and tools
