@@ -56,9 +56,9 @@ projects:
     context: Reinforcement Learning course project, Purdue
     description: Studied neuron dormancy in PPO agents on stationary and non-stationary MuJoCo tasks; developed a predictive-margin metric that flags neurons at risk of dormancy, and compared plasticity-preserving methods.
 
-  - title: Circuit simulator in Java
+  - title: Circuit simulator built from scratch in Java
     context: Object-Oriented Programming course project, Sharif, 2020
-    description: Co-developed a SPICE-style transient simulator (27 classes, ~3.6k lines) for R, L, C, ideal diodes, and independent and dependent sources, with a Swing GUI for drawing circuits and plotting results.
+    description: "Built a SPICE-style simulator with a teammate in 5 weeks: parses netlists, catches invalid circuits, simulates over time, and plots results in a GUI. Wrote about two-thirds of the code."
     url: https://github.com/ErfunBaghaei/BPspice10ten
 
 education:
