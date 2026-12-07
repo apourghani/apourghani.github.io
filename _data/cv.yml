@@ -79,7 +79,7 @@ skills:
   - area: Languages and tools
     tools: Python, C/C++, Linux, Git
   - area: Coursework
-    tools: Reinforcement Learning, Convex Optimization, Optimization for Deep Learning, Statistical ML, Deep Learning (graduate), Neuroscience (graduate), Real Analysis
+    tools: Reinforcement Learning, Convex Optimization, Optimization for Deep Learning, Statistical ML, Deep Learning (graduate), Neuroscience (graduate), Biology System Design, Real Analysis
 
 honors:
   - title: "Reviewer: EMNLP, NAACL"
