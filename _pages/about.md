@@ -2,7 +2,7 @@
 layout: about
 title: about 
 permalink: /
-subtitle: PhD student in Electrical and Computer Engineering at Purdue | Reinforcement learning, LLM post-training, optimization
+subtitle: PhD student in Electrical and Computer Engineering at Purdue | Reinforcement Learning, LLM Post-Training, Optimization
 
 profile:
   align: right

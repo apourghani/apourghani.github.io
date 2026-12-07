@@ -1,6 +1,6 @@
 name: Aliasghar (Amin) Pourghani
 publication_name: Aliasghar Pourghani
-position: Ph.D. student, Purdue ECE · Reinforcement learning, LLM post-training, optimization
+position: Ph.D. student, Purdue ECE · Reinforcement Learning, LLM Post-Training, Optimization
 
 publications:
   - title: Quotient-Categorical Representations for Bellman-Compatible Average-Reward Distributional Reinforcement Learning
@@ -45,7 +45,7 @@ research:
       - topic: On-policy distillation for LLM post-training (manuscript in preparation)
         description: Developing on-policy distillation, where the student LLM learns from teacher feedback on its own samples.
       - topic: Adaptive test-time compute for LLM reasoning (joint first author)
-        description: Showed that SMC power-sampling decoding already estimates sequence-level Rényi entropy, an uncertainty signal at zero extra model calls. Order-1/2 entropy was the best zero-cost selective-prediction signal in 10 of 13 settings; on MATH500 its AUROC exceeded log-probability by 0.022–0.044 for all four models. Designed a two-pass particle-allocation policy for Qwen2.5-Math-7B that matches the 64-particle baseline on MATH500 (76.6%, 3 seeds) with 34.2% fewer particles.
+        description: Showed that SMC power-sampling decoding already estimates sequence-level Rényi entropy, an uncertainty signal at zero extra model calls. Order-1/2 entropy was the best zero-cost selective-prediction signal in 10 of 13 settings. Designed a two-pass particle-allocation policy for Qwen2.5-Math-7B that matches the 64-particle baseline on MATH500 (76.6%, 3 seeds) with 34.2% fewer particles.
       - topic: Average-reward distributional RL (NeurIPS 2026)
         description: Designed a quotient-categorical representation that makes distributional RL Bellman-compatible in the average-reward setting. Proved non-expansiveness and fixed-point existence of the projected operator, and almost-sure convergence with finite-iteration bounds for TD learning under i.i.d. and Markovian sampling, including with an online gain estimate.
       - topic: Optimal control in coupled-dynamics environments
