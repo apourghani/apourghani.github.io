@@ -57,9 +57,8 @@ projects:
     description: Studied neuron dormancy in PPO agents on stationary and non-stationary MuJoCo tasks; developed a predictive-margin metric that flags neurons at risk of dormancy, and compared plasticity-preserving methods.
 
   - title: Circuit simulator built from scratch in Java
-    context: Object-Oriented Programming course project, Sharif, 2020
-    description: "Built a SPICE-style circuit simulator with a teammate in 5 weeks: parses netlists, catches invalid circuits, simulates over time, and plots results in a GUI. Wrote about two-thirds of the code."
-    url: https://github.com/ErfunBaghaei/BPspice10ten
+    context: Object-Oriented Programming course project, Sharif
+    description: "Built a SPICE-style circuit simulator with a teammate in 5 weeks: parses netlists, catches invalid circuits, simulates over time, and plots results in a GUI. Wrote 2,400+ of its ~3,100 lines of code."
 
 education:
   - institution: Purdue University
@@ -78,7 +77,7 @@ skills:
   - area: Methods
     tools: PPO, GRPO, DPO, distributional RL, TD learning, knowledge distillation, sequential Monte Carlo decoding
   - area: Compute
-    tools: 4× NVIDIA A100 80GB; models from 1B to 72B parameters (72B for inference)
+    tools: 4× NVIDIA A100 80GB; models from 1B to 72B parameters
   - area: ML stack
     tools: PyTorch, Hugging Face Transformers, vLLM, MuJoCo, NumPy, pandas
   - area: Languages and tools
