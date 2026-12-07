@@ -42,7 +42,7 @@ research:
     institution: Purdue University
     dates: Aug. 2024–Present
     contributions:
-      - topic: On-policy distillation for LLM post-training (ongoing)
+      - topic: On-policy distillation for LLM post-training (manuscript in preparation)
         description: Developing on-policy distillation, where the student LLM learns from teacher feedback on its own samples.
       - topic: Adaptive test-time compute for LLM reasoning (joint first author)
         description: Showed that SMC power-sampling decoding already estimates sequence-level Rényi entropy, an uncertainty signal at zero extra model calls. Order-1/2 entropy was the best zero-cost selective-prediction signal in 10 of 13 settings; on MATH500 its AUROC exceeded log-probability by 0.022–0.044 for all four models. Designed a two-pass particle-allocation policy for Qwen2.5-Math-7B that matches the 64-particle baseline on MATH500 (76.6%, 3 seeds) with 34.2% fewer particles.
