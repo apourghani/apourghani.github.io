@@ -53,7 +53,7 @@ research:
 
 projects:
   - title: Plasticity loss in PPO under distribution shift
-    context: Course project, Purdue
+    context: Reinforcement Learning course project, Purdue
     description: Studied neuron dormancy in PPO agents on stationary and non-stationary MuJoCo tasks; developed a predictive-margin metric that flags neurons at risk of dormancy, and compared plasticity-preserving methods.
 
 education:
@@ -77,9 +77,9 @@ skills:
   - area: ML stack
     tools: PyTorch, Hugging Face Transformers, vLLM, MuJoCo, NumPy, pandas
   - area: Languages and tools
-    tools: Python, C/C++, Docker, Linux, Git
+    tools: Python, C/C++, Linux, Git
   - area: Coursework
-    tools: Reinforcement Learning, Convex Optimization, Optimization for Deep Learning, Statistical ML, Deep Learning (graduate), Real Analysis
+    tools: Reinforcement Learning, Convex Optimization, Optimization for Deep Learning, Statistical ML, Deep Learning (graduate), Neuroscience (graduate), Real Analysis
 
 honors:
   - title: "Reviewer: EMNLP, NAACL"
