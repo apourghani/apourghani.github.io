@@ -13,8 +13,8 @@ img_alt: "Adaptive particle allocation using sequence-level Rényi entropy"
 importance: 1
 category: research
 featured: true
-venue: arXiv
-year: 2026
+venue: Submitted to NAACL
+year: "(arXiv 2026)"
 paper_url: https://arxiv.org/abs/2611.13414v1
 ---
 
