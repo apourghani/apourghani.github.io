@@ -72,7 +72,7 @@ layout: default
 
   {% if cv.projects %}
   <section class="research-cv__section" aria-labelledby="cv-projects">
-    <h2 id="cv-projects">Selected project</h2>
+    <h2 id="cv-projects">Selected projects</h2>
     <ul class="research-cv__entries">
       {% for entry in cv.projects %}
         <li>
@@ -80,7 +80,7 @@ layout: default
             <h3>{{ entry.title | escape }}</h3>
             <p class="research-cv__date">{{ entry.context | escape }}</p>
           </div>
-          <p>{{ entry.description | escape }}</p>
+          <p>{{ entry.description | escape }}{% if entry.url %} <a href="{{ entry.url }}">[code]</a>{% endif %}</p>
         </li>
       {% endfor %}
     </ul>
