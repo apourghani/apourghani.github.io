@@ -58,7 +58,7 @@ projects:
 
   - title: Circuit simulator built from scratch in Java
     context: Object-Oriented Programming course project, Sharif, 2020
-    description: "Built a SPICE-style simulator with a teammate in 5 weeks: parses netlists, catches invalid circuits, simulates over time, and plots results in a GUI. Wrote about two-thirds of the code."
+    description: "Built a SPICE-style circuit simulator with a teammate in 5 weeks: parses netlists, catches invalid circuits, simulates over time, and plots results in a GUI. Wrote about two-thirds of the code."
     url: https://github.com/ErfunBaghaei/BPspice10ten
 
 education:
